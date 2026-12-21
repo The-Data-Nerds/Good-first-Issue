@@ -235,3 +235,12 @@ _Remember: Every expert was once a beginner. You've got this!_ 💪
 ⭐ **Star this repo** | 🔀 **Fork it** | 🤝 **Contribute**
 
 </div>
+
+## Contribution Guidelines
+
+We welcome contributions from everyone!
+
+- Keep your changes simple and meaningful.
+- Write clear commit messages.
+- Test your changes before submitting a pull request.
+- Follow the existing project structure.

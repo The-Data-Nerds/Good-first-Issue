@@ -102,6 +102,7 @@ Follow the guide and come back here once your contribution is merged!
 | [meghapise07](https://github.com/meghapise07) | 1 |
 | [adityarathore17112002-rgb](https://github.com/adityarathore17112002-rgb) | 1 |
 | [Copilot](https://github.com/Copilot) | 1 |
+| [noharagoku](https://github.com/noharagoku) | 1 |
 <!-- TIMERS-END -->
 
 > 💡 Every merged PR counts — keep contributing to climb the tiers! Full details in [CONTRIBUTORS.md](CONTRIBUTORS.md)

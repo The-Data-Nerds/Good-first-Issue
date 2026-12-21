@@ -5,7 +5,7 @@
 ![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 ![First Timers Only](https://img.shields.io/badge/first--timers--only-friendly-blue.svg)
-![Contributors](https://img.shields.io/github/contributors/Adez017/Good-first-Issue)
+![Contributors](https://img.shields.io/github/contributors/The-Data-Nerds/Good-first-Issue)
 
 **Welcome to the most beginner-friendly open source project! 🎉**
 

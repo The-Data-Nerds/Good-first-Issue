@@ -303,8 +303,12 @@ You should see your PR with a number (e.g., `#42`).
 ```bash
 git add README.md
 git commit --amend -m "Add [Your Name] to contributors list"
-git push -f origin add-your-name
+git push --force-with-lease origin add-your-name
 ```
+
+**Why `--force-with-lease`?**
+
+Amending a commit changes its history, so a normal push may be rejected. `--force-with-lease` allows the updated history to be pushed, but checks that the remote branch hasn't changed unexpectedly since your last fetch.
 
 **Need more help?**
 → See `FAQ.md` for common questions
